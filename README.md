@@ -1,5 +1,5 @@
 # It's Mario :grin:
-Creation is what drives me. As a computer science student, I see software engineering as the pinnacle of human ingenuity, and so I have made it my goal to develop the skills needed to become a great software developer.  
+Creation is what drives me. As a computer science student, I choose software engineering as my concentration because I see it as the best way to bring my creations to life. I have made it my goal to develop the skills needed to become a great software developer and continue to grow in my profession.  
 
 ## :hammer: Technologies & Tools  
 - Java | Python | JavaScript
