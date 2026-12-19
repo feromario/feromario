@@ -6,7 +6,7 @@ Creation is what drives me. As a computer science student, I choose software eng
 - Git | React | AWS
 
 ## :construction: Currently Building  
-- NetScope: A browser extension for detecting links which are unsafe to visit.
+- honkhonkmath: An educational algebra program for kids.
 
 ## :e-mail: Connect With Me  
 - LinkedIn: https://www.linkedin.com/in/mariofero/
